@@ -1,0 +1,367 @@
+{
+    "jenis_beras": [
+        {
+            "id": 1,
+            "nama": "Anyar \/ Panimor",
+            "stok": 12584,
+            "harga": 13300,
+            "created_at": "2026-11-19T03:44:09.000000Z",
+            "updated_at": "2026-11-19T04:06:19.000000Z"
+        },
+        {
+            "id": 2,
+            "nama": "Koning",
+            "stok": 184.5,
+            "harga": 10000,
+            "created_at": "2026-11-19T03:44:09.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 3,
+            "nama": "Menir",
+            "stok": 350,
+            "harga": 10000,
+            "created_at": "2026-11-19T03:44:09.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 4,
+            "nama": "Palotan",
+            "stok": 450,
+            "harga": 16000,
+            "created_at": "2026-11-19T03:44:09.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 5,
+            "nama": "Panimberek",
+            "stok": 1013.5,
+            "harga": 12000,
+            "created_at": "2026-11-19T03:44:09.000000Z",
+            "updated_at": "2026-11-19T04:06:33.000000Z"
+        }
+    ],
+    "saldo": [
+        {
+            "id": 1,
+            "nama": "Sementara",
+            "nominal": 100000000,
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 2,
+            "nama": "Kas Operasional Gudang",
+            "nominal": 124461868,
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        }
+    ],
+    "saldo_tambahan": [
+        {
+            "id": 1,
+            "keterangan": "Ari Tg 3",
+            "nominal": 30,
+            "status": "aktif",
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 2,
+            "keterangan": "H Hamide Tgl 5",
+            "nominal": 50,
+            "status": "aktif",
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 3,
+            "keterangan": "Ari Tgl 15",
+            "nominal": 40000,
+            "status": "aktif",
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 4,
+            "keterangan": "H Latep",
+            "nominal": 13000,
+            "status": "aktif",
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 5,
+            "keterangan": "H Hamide",
+            "nominal": 25000,
+            "status": "aktif",
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 6,
+            "keterangan": "Saldo Tambahan Bos",
+            "nominal": 30230000,
+            "status": "aktif",
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        }
+    ],
+    "saldo_beras": [
+        {
+            "id": 1,
+            "jenis_beras_id": 5,
+            "pemilik": "H Sadin",
+            "berat": 500,
+            "harga_satuan": 12000,
+            "total": 6000000,
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 2,
+            "jenis_beras_id": 5,
+            "pemilik": "Hana",
+            "berat": 1165.5,
+            "harga_satuan": 12000,
+            "total": 13986000,
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        }
+    ],
+    "pinjaman": [
+        {
+            "id": 1,
+            "nama": "H Rus",
+            "jumlah": 300000,
+            "status": "aktif",
+            "created_at": "2026-11-19T01:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 2,
+            "nama": "H Munawar",
+            "jumlah": 2000000,
+            "status": "aktif",
+            "created_at": "2026-11-18T22:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 3,
+            "nama": "Misnawar",
+            "jumlah": 50000,
+            "status": "aktif",
+            "created_at": "2026-11-18T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 4,
+            "nama": "Alekna Ida Kolor",
+            "jumlah": 1000000,
+            "status": "aktif",
+            "created_at": "2026-11-17T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 5,
+            "nama": "Hasan",
+            "jumlah": 300000,
+            "status": "aktif",
+            "created_at": "2026-11-16T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 6,
+            "nama": "Mar Braji",
+            "jumlah": 300000,
+            "status": "aktif",
+            "created_at": "2026-11-15T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 7,
+            "nama": "Sale Ra",
+            "jumlah": 350000,
+            "status": "aktif",
+            "created_at": "2026-11-14T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 8,
+            "nama": "Wiwi Sandar",
+            "jumlah": 500000,
+            "status": "aktif",
+            "created_at": "2026-08-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 9,
+            "nama": "Dani",
+            "jumlah": 500000,
+            "status": "aktif",
+            "created_at": "2026-07-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 10,
+            "nama": "Imama",
+            "jumlah": 300000,
+            "status": "aktif",
+            "created_at": "2026-06-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 11,
+            "nama": "Pak Usman",
+            "jumlah": 500000,
+            "status": "lunas",
+            "created_at": "2026-11-09T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 12,
+            "nama": "Bu Fatimah",
+            "jumlah": 1500000,
+            "status": "lunas",
+            "created_at": "2026-11-08T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 13,
+            "nama": "Samsul Arifin",
+            "jumlah": 350000,
+            "status": "lunas",
+            "created_at": "2026-11-07T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        }
+    ],
+    "beras_belum_bayar": [
+        {
+            "id": 2,
+            "jenis_beras_id": 2,
+            "pemilik": "Andi",
+            "berat": 300,
+            "harga_per_kg": 10000,
+            "total": 3000000,
+            "potong_pinjaman": false,
+            "dibayar_at": "2026-11-19T04:10:39.000000Z",
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T04:10:39.000000Z",
+            "pinjaman": []
+        },
+        {
+            "id": 3,
+            "jenis_beras_id": 1,
+            "pemilik": "Nabila",
+            "berat": 122.5,
+            "harga_per_kg": 13300,
+            "total": 1629250,
+            "potong_pinjaman": false,
+            "dibayar_at": null,
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z",
+            "pinjaman": []
+        },
+        {
+            "id": 4,
+            "jenis_beras_id": 1,
+            "pemilik": "Rudi",
+            "berat": 66,
+            "harga_per_kg": 13400,
+            "total": 884400,
+            "potong_pinjaman": false,
+            "dibayar_at": "2026-11-18T03:44:09.000000Z",
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z",
+            "pinjaman": []
+        },
+        {
+            "id": 5,
+            "jenis_beras_id": 1,
+            "pemilik": "Agus",
+            "berat": 70,
+            "harga_per_kg": 13400,
+            "total": 938000,
+            "potong_pinjaman": false,
+            "dibayar_at": "2026-11-17T03:44:09.000000Z",
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z",
+            "pinjaman": []
+        },
+        {
+            "id": 6,
+            "jenis_beras_id": 1,
+            "pemilik": "pes",
+            "berat": 10,
+            "harga_per_kg": 13300,
+            "total": 133000,
+            "potong_pinjaman": true,
+            "dibayar_at": null,
+            "created_at": "2026-11-19T04:06:19.000000Z",
+            "updated_at": "2026-11-19T04:12:41.000000Z",
+            "pinjaman": [
+                {
+                    "id": 1,
+                    "nama": "H Rus",
+                    "jumlah": 300000,
+                    "status": "aktif",
+                    "created_at": "2026-11-19T01:44:10.000000Z",
+                    "updated_at": "2026-11-19T03:44:10.000000Z",
+                    "pivot": {
+                        "beras_belum_bayar_id": 6,
+                        "pinjaman_id": 1
+                    }
+                }
+            ]
+        }
+    ],
+    "transaksi_kasir": [
+        {
+            "id": 1,
+            "tipe": "jual",
+            "jenis_beras_id": 1,
+            "nama_pihak": "Toko Barokah Beras",
+            "berat": 150,
+            "harga_per_kg": 13500,
+            "total": 2025000,
+            "catatan": "Penjualan tunai",
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        },
+        {
+            "id": 2,
+            "tipe": "beli",
+            "jenis_beras_id": 5,
+            "nama_pihak": "Pak Haji Sanusi",
+            "berat": 200,
+            "harga_per_kg": 12000,
+            "total": 2400000,
+            "catatan": "Beli beras panen baru",
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        }
+    ],
+    "pengaturan": [
+        {
+            "id": 1,
+            "kunci": "kode_unik",
+            "nilai": "$2y$12$Ydo5nlG5HtL1yAThDi1A.uIpl8qWfbVnXETOOFzQY2sKCqB0LPYlm",
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T04:19:13.000000Z"
+        },
+        {
+            "id": 2,
+            "kunci": "kode_unik_plain",
+            "nilai": "12345",
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T04:19:13.000000Z"
+        },
+        {
+            "id": 3,
+            "kunci": "saldo_asli",
+            "nilai": "224461868",
+            "created_at": "2026-11-19T03:44:10.000000Z",
+            "updated_at": "2026-11-19T03:44:10.000000Z"
+        }
+    ]
+}

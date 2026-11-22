@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "287580174922",
+    "project_id": "list-tesnet",
+    "storage_bucket": "list-tesnet.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:287580174922:android:c5c2a6bfcc12f96656c4b3",
+        "android_client_info": {
+          "package_name": "com.nyonar.nyonar"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "287580174922-5q62omv9shcnj78eq4qdur034acd8of2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLXsf3rpyo6ksD2JppGqrFYByjXdwo_8Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "287580174922-5q62omv9shcnj78eq4qdur034acd8of2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+vendor/
+Pods/
+.venv/
+venv/
+venv_mac/
+__pycache__/
+*.pyc
+
+# Build & Cache
+.next/
+.nuxt/
+.output/
+.tanstack/
+.svelte-kit/
+.turbo/
+.cache/
+.expo/
+.dart_tool/
+.gradle/
+dist/
+dist-ssr/
+build/
+.firebase/
+*.tsbuildinfo
+
+# Archives, Binaries & Logs
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.apk
+*.aab
+*.ipa
+*.dmg
+*.iso
+*.log
+*.cpuprofile
+*.heapsnapshot
+.DS_Store
+Thumbs.db
+
+# Runtime Session Data
+wa-sessions/
+baileys_auth_info/
+storage/logs/*
+storage/framework/cache/*
+storage/framework/views/*
+storage/framework/sessions/*
